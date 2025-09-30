@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kişisel Web Sitem</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="#hakkimda">Hakkımda</a></li>
+                <li><a href="#projeler">Projelerim</a></li>
+                <li><a href="#yetenekler">Yeteneklerim</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#iletisim">İletişim</a></li>
+                <li><a href="#sertifikalar">Sertifikalarım</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="hakkimda">
+            <h1>Hakkımda</h1>
+            <img src="assets/fotograf.jpg" alt="Berfin'in Fotoğrafı" class="profil-foto">
+            <p>Merhaba,ben Berfin.Akdeniz Üniversitesi Bilgisayar Programcılığı mezunuyum.Web geliştirme,masaüstü yazılımlar ve veritabanı sistemleriyle ilgileniyorum.Boş zamanlarımda küçük projeler geliştiriyor,C# ve web teknolojileri üzerine çalışmalar yapıyorum.Amacım modern ve kullanıcı dostu yazılımlar geliştirmek.</p>
+            <a href="assets/berfin-cv.pdf" download class="cv-indir-btn"><i class="fa-solid fa-file-arrow-down"></i> CV'mi İndir (PDF)</a>
+        </section>
+        <section id="projeler">
+            <h1>Projelerim</h1>
+            <div id="projeler-listesi"></div>
+        </section>
+        <section id="ziyaretci-defteri">
+            <h1>Ziyaretçi Defteri</h1>
+            <form id="yorum-formu" action="ziyaretci-defteri.php" method="POST">
+                <input type="text" name="isim" placeholder="Adınız" required>
+                <textarea name="yorum" placeholder="Yorumunuz" required></textarea>
+                <button type="submit">Yorumu Gönder</button>
+            </form>
+            <div id="yorumlar-listesi">
+                <?php include 'ziyaretci-defteri.php'; ?>
+            </div>
+        </section>
+        <section id="sertifikalar">
+            <h1>Sertifikalarım</h1>
+            <div class="sertifika-kart">
+                <img src="assets/sertifika.jpg" alt="Sertifika" class="sertifika-img">
+                <div class="sertifika-aciklama">
+                    <strong>C# Programlama:Visual Studio 2022 ile Sıfırdan Uzmanlığa C#</strong><br>
+                    Udemy, 2025<br>
+                    Nesne yönelimli programlama,hata yönetimi,veri yapıları ve algoritma konularını içeren kapsamlı eğitim.
+                </div>
+            </div>
+        </section>
+        <section id="yetenekler">
+            <h1>Yeteneklerim</h1>
+            <ul id="yetenekler-listesi"></ul>
+        </section>
+        <section id="blog">
+            <h1>Blog</h1>
+            <div id="blog-yazilari"></div>
+            <button id="yeni-blog-btn">Yeni Blog Yazısı Ekle</button>
+        </section>
+        <section id="iletisim">
+            <h1>İletişim</h1>
+            <form id="iletisim-formu">
+                <input type="text" name="isim" placeholder="Adınız" required>
+                <input type="email" name="email" placeholder="E-posta" required>
+                <textarea name="mesaj" placeholder="Mesajınız" required></textarea>
+                <button type="submit">Gönder</button>
+            </form>
+            <div id="iletisim-sonuc"></div>
+            <div class="iletisim-bilgileri">
+                <p><i class="fa-solid fa-envelope"></i> berfin.sari.dev@gmail.com</p>
+                <p><a href="https://www.linkedin.com/in/berfin-sarı-2b43652a4/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a></p>
+                <p><a href="https://www.instagram.com/berfinnsari_/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></p>
+            </div>
+            <div class="sosyal-ikonlar">
+                <a href="mailto:berfin.sari.dev@gmail.com" target="_blank" title="Mail"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://www.linkedin.com/in/berfin-sarı-2b43652a4/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/berfinnsari_/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </section>
+    </main>
+    <footer style="text-align:center;margin:40px 0 10px 0;font-size:0.95em;color:#aaa;">
+        <a href="admin.php" style="color:#ff9800;text-decoration:none;">Yönetim Paneli</a>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

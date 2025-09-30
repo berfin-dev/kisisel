@@ -1,0 +1,360 @@
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #ff9800 0%, #ff5e62 50%, #5f2c82 100%);
+    color: #222;
+    min-height: 100vh;
+}
+header {
+    background: #222;
+    color: #fff;
+    padding: 10px 0;
+}
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+.menu li {
+    margin: 0 15px;
+}
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: 'Montserrat', Arial, sans-serif;
+    transition: color 0.2s, letter-spacing 0.2s;
+    letter-spacing: 0.5px;
+    font-size: 1.1em;
+}
+.menu a:hover {
+    color: #ff9800;
+    letter-spacing: 2px;
+}
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+}
+section {
+    margin-bottom: 40px;
+}
+h1 {
+    color: #ff9800;
+    font-size: 2em;
+    margin-bottom: 10px;
+    font-family: 'Montserrat', Arial, sans-serif;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(255,152,0,0.08);
+    transition: color 0.3s, text-shadow 0.3s;
+}
+h1:hover {
+    color: #e65100;
+    text-shadow: 0 4px 16px rgba(255,152,0,0.18);
+}
+#iletisim-formu input, #iletisim-formu textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+#iletisim-formu button {
+    background: #ff9800;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+#iletisim-formu button:hover {
+    background: #e68900;
+}
+.profil-foto {
+    width: 260px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+    display: block;
+    margin: 0 auto 20px auto;
+    border: 5px solid #ff9800;
+    background: #fff;
+}
+html {
+    scroll-behavior: smooth;
+}
+.iletisim-bilgileri {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 1.1em;
+}
+.iletisim-bilgileri i {
+    color: #ff9800;
+    margin-right: 8px;
+}
+.iletisim-bilgileri a {
+    color: #222;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.iletisim-bilgileri a:hover {
+    color: #ff9800;
+}
+.sosyal-ikonlar {
+    margin-top: 18px;
+    text-align: center;
+}
+.sosyal-ikonlar a {
+    display: inline-block;
+    margin: 0 10px;
+    font-size: 2em;
+    color: #ff9800;
+    background: #fff;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    line-height: 48px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+    transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+.sosyal-ikonlar a:hover {
+    background: #ff9800;
+    color: #fff;
+    transform: scale(1.12) rotate(-6deg);
+}
+section p {
+    font-size: 1.18em;
+    line-height: 1.8;
+    color: #333;
+    background: rgba(255,255,255,0.75);
+    padding: 18px 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(255,152,0,0.06);
+    margin-bottom: 18px;
+    transition: background 0.3s, box-shadow 0.3s;
+}
+section p strong {
+    color: #ff9800;
+    font-weight: bold;
+}
+section p:hover {
+    background: #fffbe7;
+    box-shadow: 0 4px 18px rgba(255,152,0,0.13);
+}
+.cv-indir-btn {
+    display: inline-block;
+    margin: 18px auto 0 auto;
+    padding: 12px 28px;
+    background: linear-gradient(90deg, #ff9800 60%, #ff5e62 100%);
+    color: #fff;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 1.1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(255,152,0,0.10);
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    text-align: center;
+}
+.cv-indir-btn i {
+    margin-right: 8px;
+}
+.cv-indir-btn:hover {
+    background: linear-gradient(90deg, #ff5e62 0%, #ff9800 100%);
+    color: #fff;
+    transform: scale(1.06) translateY(-2px);
+    box-shadow: 0 4px 18px rgba(255,94,98,0.13);
+}
+#sertifikalar {
+    margin-bottom: 40px;
+}
+.sertifika-kart {
+    display: flex;
+    align-items: center;
+    background: #fffbe7;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(255,152,0,0.10);
+    padding: 18px 24px;
+    margin: 0 auto 18px auto;
+    max-width: 600px;
+    gap: 24px;
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+.sertifika-kart:hover {
+    box-shadow: 0 6px 24px rgba(95,44,130,0.13);
+    transform: scale(1.03) translateY(-4px);
+}
+.sertifika-img {
+    width: 180px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 3px solid #ff9800;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    background: #fff;
+}
+.sertifika-aciklama {
+    font-size: 1.08em;
+    color: #333;
+    line-height: 1.6;
+}
+.dil-secici {
+    display: inline-block;
+    margin-left: 24px;
+    vertical-align: middle;
+}
+.dil-secici button {
+    background: #fff;
+    color: #ff9800;
+    border: 1.5px solid #ff9800;
+    border-radius: 6px;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 1em;
+    margin: 0 3px;
+    padding: 5px 14px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, border 0.2s, transform 0.2s;
+}
+.dil-secici button:hover {
+    background: #ff9800;
+    color: #fff;
+    border-color: #ff9800;
+    transform: scale(1.08);
+}
+#ziyaretci-defteri {
+    margin-bottom: 40px;
+}
+#yorum-formu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto 24px auto;
+    background: #fffbe7;
+    padding: 18px 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(255,152,0,0.06);
+}
+#yorum-formu input, #yorum-formu textarea {
+    font-size: 1em;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    resize: none;
+}
+#yorum-formu button {
+    background: linear-gradient(90deg, #ff9800 60%, #ff5e62 100%);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 0;
+    font-size: 1.1em;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+#yorum-formu button:hover {
+    background: linear-gradient(90deg, #ff5e62 0%, #ff9800 100%);
+    transform: scale(1.04);
+}
+#yorumlar-listesi {
+    max-width: 600px;
+    margin: 0 auto;
+}
+.yorum-kart {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(95,44,130,0.08);
+    padding: 14px 18px;
+    margin-bottom: 14px;
+    font-size: 1.05em;
+    color: #333;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+.yorum-kart:hover {
+    box-shadow: 0 6px 18px rgba(255,94,98,0.13);
+    transform: scale(1.02) translateY(-2px);
+}
+.yorum-isim {
+    font-weight: bold;
+    color: #ff9800;
+    margin-bottom: 4px;
+    display: block;
+}
+@media (max-width: 900px) {
+    main {
+        max-width: 98vw;
+        padding: 16px;
+    }
+    .sertifika-kart {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 14px 8px;
+    }
+    .sertifika-img {
+        width: 90vw;
+        max-width: 320px;
+        height: auto;
+        margin: 0 auto;
+        display: block;
+    }
+}
+@media (max-width: 700px) {
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+    .menu li {
+        margin: 8px 0;
+    }
+    .dil-secici {
+        margin-left: 0;
+        margin-top: 10px;
+        display: block;
+        text-align: center;
+    }
+    header nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    .cv-indir-btn {
+        width: 100%;
+        padding: 12px 0;
+        font-size: 1em;
+    }
+}
+@media (max-width: 500px) {
+    h1 {
+        font-size: 1.3em;
+    }
+    section p, .sertifika-aciklama {
+        font-size: 1em;
+        padding: 10px 8px;
+    }
+    .sosyal-ikonlar a {
+        font-size: 1.3em;
+        width: 36px;
+        height: 36px;
+        line-height: 36px;
+    }
+    .profil-foto {
+        width: 90vw;
+        max-width: 180px;
+        height: auto;
+    }
+}
